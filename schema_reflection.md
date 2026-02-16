@@ -1,0 +1,3 @@
+Firestore Schema Explanation
+
+The database is structured using three main collections: Buildings, Events, and Portals. Each collection contains documents with clearly defined fields to keep the data organized and consistent. The fields are named using camelCase and consistent data types to ensure smooth integration with a future front end application. This structure allows the front end to easily fetch buildings for a campus map page, events for a calendar page, and portals for a resources page. The schema is scalable, meaning new documents can be added without changing the overall structure. This setup also prepares the database for future AI features that may analyze events, locations, or portal usage.
